@@ -1,0 +1,12 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.png
+*.exe
+*.onnx
+# личные данные программы
+*.npz
+*.log
+settings.json
+unlock.json

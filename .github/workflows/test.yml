@@ -17,3 +17,4 @@ jobs:
       - run: python tests/test_protection.py
         env:
           LG_DATA: ${{ runner.temp }}\lg-test
+          PYTHONUTF8: "1"
